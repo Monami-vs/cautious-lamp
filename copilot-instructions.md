@@ -1,0 +1,1 @@
+C:/Users/ASUS PC/Shopify test projects/midnight-theme/AGENTS.md
